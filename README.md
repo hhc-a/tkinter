@@ -1,5 +1,5 @@
-#README
+#README00
 code environment
-equipment backgroung
+- equipment backgroung
 software limitation
 speed
